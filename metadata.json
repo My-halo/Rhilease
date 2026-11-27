@@ -1,0 +1,6 @@
+{
+  "name": "Rhileaseme",
+  "description": "Rhileaseme lease catalog: working software, leased monthly — Halo, Sovereign Engine, Marina Calculator, Meta Ads Dashboard, Code Vault, Payment Pipeline, and Project Shadow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

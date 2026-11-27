@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rhileaseme</string>
+    <string name="brand_mark">RHILEASEME</string>
+    <string name="hero_headline">Software, leased.\nNever sold.</string>
+    <string name="hero_tagline">Built by a care partner, for the people the big systems miss.</string>
+    <string name="hero_sub">Every tool below is working software, leased month to month. You get the use of it, the updates, and a builder who answers her own email. Prices are starting points — set by the builder, changeable by the builder.</string>
+
+    <string name="catalog_heading">The Lease Catalog</string>
+    <string name="catalog_subheading">Seven systems. Honest statuses — if it says early build, it means early build.</string>
+    <string name="lease_from_label">LEASE FROM</string>
+    <string name="price_per_month">/month</string>
+
+    <string name="system_halo_name">Halo</string>
+    <string name="system_halo_status">Early build</string>
+    <string name="system_halo_desc">Personal safety and independence platform — the flagship. 7-layer self-healing architecture, Shadow Watcher diagnostics, wearable direction. Born on memory-care night shifts: keep them who they are, and keep on keeping on.</string>
+
+    <string name="system_sovereign_name">Sovereign Engine</string>
+    <string name="system_sovereign_status">Code + architecture</string>
+    <string name="system_sovereign_desc">Sovereign 7-layer self-healing architecture with working engine code and an Ed25519 audit trail. The infrastructure everything else can run on.</string>
+
+    <string name="system_marina_name">Marina Calculator</string>
+    <string name="system_marina_status">Source complete</string>
+    <string name="system_marina_desc">Calculator dashboard for marinas — full source package. The most complete standalone build in the catalog, ready to lease today.</string>
+
+    <string name="system_meta_ads_name">Meta Ads Dashboard</string>
+    <string name="system_meta_ads_status">Complete</string>
+    <string name="system_meta_ads_desc">Meta Ads dashboard — authenticated shell, 30-day reporting, campaign / ad-set / ad breakdowns, verified data import. Done and verified.</string>
+
+    <string name="system_code_vault_name">Code Vault</string>
+    <string name="system_code_vault_status">Built</string>
+    <string name="system_code_vault_desc">IP fortress: patent logs covering 5 inventions, chain-of-custody records, module catalog, and an hourly valuation engine. The legal backbone for every patent filing and lease.</string>
+
+    <string name="system_payment_pipeline_name">Payment Pipeline</string>
+    <string name="system_payment_pipeline_status">Built — handshake incomplete</string>
+    <string name="system_payment_pipeline_desc">Payment pipeline (FastAPI, MongoDB, Stripe/PayPal) with Shadow Watcher, its diagnostic bot. Listed honestly: live processor keys are not connected yet.</string>
+
+    <string name="system_project_shadow_name">Project Shadow</string>
+    <string name="system_project_shadow_status">Working front end</string>
+    <string name="system_project_shadow_desc">HTML dashboard shell — named for Shadow, the therapy dog who never left her builder\'s side. Working front end, waiting on a live data source.</string>
+
+    <string name="why_leasing_title">Why leasing?</string>
+    <string name="why_leasing_body">Software this personal shouldn\'t be sold off and forgotten. A lease means it stays maintained, it stays hers, and the people using it always have a builder who picks up. One ripple at a time — from surviving to thriving.</string>
+    <string name="builder_email">Rhiannonsarahrossi@rhilease.me</string>
+    <string name="footer_copy">© 2026 Rhileaseme · Rhiannon Sarah Rossi · rhilease.me</string>
+    <string name="website_url">https://rhilease.me</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_inquire_lease">Inquire about this lease</string>
+    <string name="action_email_builder">Email builder</string>
+    <string name="action_copy_email">Copy email address</string>
+    <string name="email_copied_snackbar">Email copied: Rhiannonsarahrossi@rhilease.me</string>
+    <string name="no_email_app_snackbar">No email app found. Address copied to clipboard.</string>
+    <string name="no_browser_snackbar">Unable to open rhilease.me in browser.</string>
+    <string name="cd_brand_emblem">Rhileaseme emblem</string>
+    <string name="cd_email_icon">Email builder</string>
+    <string name="cd_open_system">Open system details</string>
+</resources>

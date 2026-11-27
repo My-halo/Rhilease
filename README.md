@@ -1,11 +1,16 @@
-<div align="center">
+# Rhileaseme (Android)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Android Kotlin + Jetpack Compose rewrite of the Rhileaseme software lease catalog (`rhilease.me`).
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Features
+- Editorial dark theme (`#0D1117` obsidian, `#F0B429` amber gold, `#38B6A5` seafoam teal) with bundled `Lora` serif and `Plus Jakarta Sans` typography.
+- Adaptive catalog grid showcasing all seven systems:
+  - Halo (`$12/month` · Early build)
+  - Sovereign Engine (`$49/month` · Code + architecture)
+  - Marina Calculator (`$25/month` · Source complete)
+  - Meta Ads Dashboard (`$25/month` · Complete)
+  - Code Vault (`$25/month` · Built)
+  - Payment Pipeline (`$12/month` · Built — handshake incomplete)
+  - Project Shadow (`$12/month` · Working front end)
+- System detail screen with direct `mailto:` lease inquiry and email clipboard copy.
+- "Why leasing?" philosophy card with direct builder contact (`Rhiannonsarahrossi@rhilease.me`) and `rhilease.me` link.
